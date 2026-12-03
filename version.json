@@ -1,10 +1,11 @@
 {
-  "versionCode": 470,
-  "versionName": "1.47",
+  "versionCode": 471,
+  "versionName": "1.48",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "Full-screen exit arrow now hides with the info card",
+  "notes": "Remote diagnostics: every player event (tune, first frame, error, retune, stall, failover, offline) and every app log line is now recorded in the backend, so a fault you cannot reproduce on your TV can be read back later • the app opens straight into the live TV shell again — the profile chooser now appears only from Settings → Switch / Manage or when several profiles exist",
   "changes": [
-    "Full-screen exit arrow now hides with the info card"
+    "Remote diagnostics: every player event (tune, first frame, error, retune, stall, failover, offline) and every app log line is now recorded in the backend, so a fault you cannot reproduce on your TV can be read back later",
+    "the app opens straight into the live TV shell again — the profile chooser now appears only from Settings → Switch / Manage or when several profiles exist"
   ],
-  "sha256": "9a170a83dcadb0690e3cf89f8dc2df53afaed1478df832eb0f2fb2d4bcac1728"
+  "sha256": "088b0ee7c232a3a1ca738b48a69743cb2b532bef0f0883ad18f225ffa52230c7"
 }
