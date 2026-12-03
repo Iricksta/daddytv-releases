@@ -1,11 +1,12 @@
 {
-  "versionCode": 471,
-  "versionName": "1.48",
+  "versionCode": 472,
+  "versionName": "1.49",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "Remote diagnostics: every player event (tune, first frame, error, retune, stall, failover, offline) and every app log line is now recorded in the backend, so a fault you cannot reproduce on your TV can be read back later • the app opens straight into the live TV shell again — the profile chooser now appears only from Settings → Switch / Manage or when several profiles exist",
+  "notes": "Live looping: the player's alignment now runs once per tune instead of after every rebuffer, and every seek is logged with both positions • the phone rotates between both landscape orientations (180 degree flip) • log rows carry the host only, never a signed path",
   "changes": [
-    "Remote diagnostics: every player event (tune, first frame, error, retune, stall, failover, offline) and every app log line is now recorded in the backend, so a fault you cannot reproduce on your TV can be read back later",
-    "the app opens straight into the live TV shell again — the profile chooser now appears only from Settings → Switch / Manage or when several profiles exist"
+    "Live looping: the player's alignment now runs once per tune instead of after every rebuffer, and every seek is logged with both positions",
+    "the phone rotates between both landscape orientations (180 degree flip)",
+    "log rows carry the host only, never a signed path"
   ],
-  "sha256": "088b0ee7c232a3a1ca738b48a69743cb2b532bef0f0883ad18f225ffa52230c7"
+  "sha256": "8c23e9ebfad81062749cf0112564ac1dbcae38b2e79b37a86a58309cf825e0af"
 }
