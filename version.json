@@ -1,12 +1,14 @@
 {
-  "versionCode": 472,
-  "versionName": "1.49",
+  "versionCode": 473,
+  "versionName": "1.50",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "Live looping: the player's alignment now runs once per tune instead of after every rebuffer, and every seek is logged with both positions • the phone rotates between both landscape orientations (180 degree flip) • log rows carry the host only, never a signed path",
+  "notes": "Sign-in goes straight to Home with no Who's Watching step • Home opens at Live now instead of News & Weather • guide snapshots, diagnostics and route health are session-protected • device-scoped login lockout, scoped cleartext and release-key guard • Search, Settings, Melbourne dates and Aurora polish",
   "changes": [
-    "Live looping: the player's alignment now runs once per tune instead of after every rebuffer, and every seek is logged with both positions",
-    "the phone rotates between both landscape orientations (180 degree flip)",
-    "log rows carry the host only, never a signed path"
+    "Sign-in goes straight to Home with no Who's Watching step",
+    "Home opens at Live now instead of News & Weather",
+    "guide snapshots, diagnostics and route health are session-protected",
+    "device-scoped login lockout, scoped cleartext and release-key guard",
+    "Search, Settings, Melbourne dates and Aurora polish"
   ],
-  "sha256": "8c23e9ebfad81062749cf0112564ac1dbcae38b2e79b37a86a58309cf825e0af"
+  "sha256": "bafd9bdc8b0afdfdc4a235166ff081396d7c4953d53604f16b9764383c661e0f"
 }
