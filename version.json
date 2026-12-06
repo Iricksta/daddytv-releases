@@ -1,14 +1,12 @@
 {
-  "versionCode": 473,
-  "versionName": "1.50",
+  "versionCode": 474,
+  "versionName": "1.51",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "Sign-in goes straight to Home with no Who's Watching step • Home opens at Live now instead of News & Weather • guide snapshots, diagnostics and route health are session-protected • device-scoped login lockout, scoped cleartext and release-key guard • Search, Settings, Melbourne dates and Aurora polish",
+  "notes": "Playback: a working channel no longer freezes or stops after a source error, and retries keep the picture • Retries re-anchor to the 6 s live delay instead of jumping to the live edge • Tablet and phone text is 10% larger (TV unchanged)",
   "changes": [
-    "Sign-in goes straight to Home with no Who's Watching step",
-    "Home opens at Live now instead of News & Weather",
-    "guide snapshots, diagnostics and route health are session-protected",
-    "device-scoped login lockout, scoped cleartext and release-key guard",
-    "Search, Settings, Melbourne dates and Aurora polish"
+    "Playback: a working channel no longer freezes or stops after a source error, and retries keep the picture",
+    "Retries re-anchor to the 6 s live delay instead of jumping to the live edge",
+    "Tablet and phone text is 10% larger (TV unchanged)"
   ],
-  "sha256": "bafd9bdc8b0afdfdc4a235166ff081396d7c4953d53604f16b9764383c661e0f"
+  "sha256": "f489f86538c7ba30b2a48f2e957679233e517c3fe103e36677d3c1135caa7937"
 }
