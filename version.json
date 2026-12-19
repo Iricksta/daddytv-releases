@@ -1,12 +1,16 @@
 {
-  "versionCode": 474,
-  "versionName": "1.51",
+  "versionCode": 481,
+  "versionName": "1.52",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "Playback: a working channel no longer freezes or stops after a source error, and retries keep the picture • Retries re-anchor to the 6 s live delay instead of jumping to the live edge • Tablet and phone text is 10% larger (TV unchanged)",
+  "notes": "New Vesper look on TV and tablet: Home, Guide, Sports, Kids, Search, Settings and the player • Guide refresh reuses unchanged feeds: about 2 s on the TV instead of 18 s • Home: channel rows scroll every channel and keep their place when moving between rows • Guide rebuilt with a clearer channel column, programme blocks and details panel • Removed the dead tvnow source • TimStreams and Sportsbite channels play again • Guide feeds: the two dead feeds are gone, so the guide matches the live line-up",
   "changes": [
-    "Playback: a working channel no longer freezes or stops after a source error, and retries keep the picture",
-    "Retries re-anchor to the 6 s live delay instead of jumping to the live edge",
-    "Tablet and phone text is 10% larger (TV unchanged)"
+    "New Vesper look on TV and tablet: Home, Guide, Sports, Kids, Search, Settings and the player",
+    "Guide refresh reuses unchanged feeds: about 2 s on the TV instead of 18 s",
+    "Home: channel rows scroll every channel and keep their place when moving between rows",
+    "Guide rebuilt with a clearer channel column, programme blocks and details panel",
+    "Removed the dead tvnow source",
+    "TimStreams and Sportsbite channels play again",
+    "Guide feeds: the two dead feeds are gone, so the guide matches the live line-up"
   ],
-  "sha256": "f489f86538c7ba30b2a48f2e957679233e517c3fe103e36677d3c1135caa7937"
+  "sha256": "95bb83e7dd279c09e050c95e47b1eedfa08b3e61d508361fed7f82fd69c3bad3"
 }
