@@ -1,16 +1,13 @@
 {
-  "versionCode": 481,
-  "versionName": "1.52",
+  "versionCode": 489,
+  "versionName": "1.53",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "New Vesper look on TV and tablet: Home, Guide, Sports, Kids, Search, Settings and the player • Guide refresh reuses unchanged feeds: about 2 s on the TV instead of 18 s • Home: channel rows scroll every channel and keep their place when moving between rows • Guide rebuilt with a clearer channel column, programme blocks and details panel • Removed the dead tvnow source • TimStreams and Sportsbite channels play again • Guide feeds: the two dead feeds are gone, so the guide matches the live line-up",
+  "notes": "theDaddy live channels are back: 309 channels, 347 cards in total • Sports matches list theDaddy feeds by site name, after PPV • theDaddy channels keep playing through automatic token renewals • Guide now matches 228 channels and refreshes in about 2 seconds",
   "changes": [
-    "New Vesper look on TV and tablet: Home, Guide, Sports, Kids, Search, Settings and the player",
-    "Guide refresh reuses unchanged feeds: about 2 s on the TV instead of 18 s",
-    "Home: channel rows scroll every channel and keep their place when moving between rows",
-    "Guide rebuilt with a clearer channel column, programme blocks and details panel",
-    "Removed the dead tvnow source",
-    "TimStreams and Sportsbite channels play again",
-    "Guide feeds: the two dead feeds are gone, so the guide matches the live line-up"
+    "theDaddy live channels are back: 309 channels, 347 cards in total",
+    "Sports matches list theDaddy feeds by site name, after PPV",
+    "theDaddy channels keep playing through automatic token renewals",
+    "Guide now matches 228 channels and refreshes in about 2 seconds"
   ],
-  "sha256": "95bb83e7dd279c09e050c95e47b1eedfa08b3e61d508361fed7f82fd69c3bad3"
+  "sha256": "35fe431a2965021ee2b88816d362de2f97a5d841b47eb5cae14a4f7d7e9142e4"
 }
