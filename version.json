@@ -1,13 +1,12 @@
 {
-  "versionCode": 489,
-  "versionName": "1.53",
+  "versionCode": 490,
+  "versionName": "1.54",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "theDaddy live channels are back: 309 channels, 347 cards in total • Sports matches list theDaddy feeds by site name, after PPV • theDaddy channels keep playing through automatic token renewals • Guide now matches 228 channels and refreshes in about 2 seconds",
+  "notes": "TVs keep their display mode at launch, so no HDMI handshake or black flash on Shield and projectors • The start window now matches the loading screen • Home: LEFT now moves to the nav rail from the first hero slide or first channel card",
   "changes": [
-    "theDaddy live channels are back: 309 channels, 347 cards in total",
-    "Sports matches list theDaddy feeds by site name, after PPV",
-    "theDaddy channels keep playing through automatic token renewals",
-    "Guide now matches 228 channels and refreshes in about 2 seconds"
+    "TVs keep their display mode at launch, so no HDMI handshake or black flash on Shield and projectors",
+    "The start window now matches the loading screen",
+    "Home: LEFT now moves to the nav rail from the first hero slide or first channel card"
   ],
-  "sha256": "35fe431a2965021ee2b88816d362de2f97a5d841b47eb5cae14a4f7d7e9142e4"
+  "sha256": "e545b785cc04f09e3ba5dadd12a445a051d9b98fb26466a1f0269910fe025c87"
 }
