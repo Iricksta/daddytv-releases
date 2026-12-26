@@ -1,12 +1,13 @@
 {
-  "versionCode": 490,
-  "versionName": "1.54",
+  "versionCode": 491,
+  "versionName": "1.55",
   "apkUrl": "https://raw.githubusercontent.com/Iricksta/daddytv-releases/main/app-release.apk",
-  "notes": "TVs keep their display mode at launch, so no HDMI handshake or black flash on Shield and projectors • The start window now matches the loading screen • Home: LEFT now moves to the nav rail from the first hero slide or first channel card",
+  "notes": "Fire TV: a decoder error now retries the same feed instead of changing source • Fire TV: the screen stays awake on the menus and while connecting • Sports: a theDaddy feed that fails to start is skipped quickly instead of a long walk through its feeds • Sports: the background check now measures PPV · Main, so a 540p fallback returns to the 1080p feed by itself when it is healthy again",
   "changes": [
-    "TVs keep their display mode at launch, so no HDMI handshake or black flash on Shield and projectors",
-    "The start window now matches the loading screen",
-    "Home: LEFT now moves to the nav rail from the first hero slide or first channel card"
+    "Fire TV: a decoder error now retries the same feed instead of changing source",
+    "Fire TV: the screen stays awake on the menus and while connecting",
+    "Sports: a theDaddy feed that fails to start is skipped quickly instead of a long walk through its feeds",
+    "Sports: the background check now measures PPV · Main, so a 540p fallback returns to the 1080p feed by itself when it is healthy again"
   ],
-  "sha256": "e545b785cc04f09e3ba5dadd12a445a051d9b98fb26466a1f0269910fe025c87"
+  "sha256": "8608adabfdbd81b5a4c38681de7a135584709fc7c007632adf945aff4ff69bb4"
 }
